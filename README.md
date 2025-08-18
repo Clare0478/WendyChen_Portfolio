@@ -17,7 +17,7 @@
 
 #### 1. 嬰兒 CPR 模擬訓練儀
 - **類型**：專題研究  
-- **貢獻**：系統架構規劃與開發介面  
+- **貢獻**：系統架構規劃與開發設計介面  
 - **技術重點**：設計嬰兒急救練習模擬器，針對 CPR 訓練數據進行系統開發
 - **相關成果**
 <img width="870" height="492" alt="image" src="https://github.com/user-attachments/assets/bebb9cc2-93fa-41b3-9d50-45f16c5584a3" />
