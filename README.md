@@ -68,7 +68,7 @@
   - 模擬使用情境並進行測試
 - **技術重點**：規劃需求、資料對照和交換、後端整合、國際合作
 - **相關成果**
-<img width="865" height="740" alt="image" src="https://github.com/user-attachments/assets/f3ad29c8-5711-44f0-82e7-923b98b199c8" />
+<img width="660" height="378" alt="image" src="https://github.com/user-attachments/assets/efd48a1d-a7ef-4e20-99da-fd27353f140a" />
 <img width="865" height="546" alt="image" src="https://github.com/user-attachments/assets/d0d44c24-7918-494a-a8ed-ee4ee5fb5c43" />
 <img width="865" height="487" alt="image" src="https://github.com/user-attachments/assets/352cfa15-47f5-4c0e-88df-f7abefc30984" />
 
