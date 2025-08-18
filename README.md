@@ -34,7 +34,7 @@
   - UI/UX 設計  
   - 權限規劃  
   - 系統撰寫與測試流程
-- **技術重點**：需求規劃、整個系統從零開始設計、協作開發
+- **技術重點**：需求規劃、從零開始設計系統、協作開發
 - **相關成果**：
 <img width="881" height="473" alt="image" src="https://github.com/user-attachments/assets/c4dad37e-d40f-4827-b4fd-b2a71c56fe78" />
 <img width="930" height="308" alt="image" src="https://github.com/user-attachments/assets/d9952880-8811-4bd8-80c1-a6cb5586c04f" />
