@@ -17,9 +17,13 @@
 
 #### 1. 嬰兒 CPR 模擬訓練儀
 - **類型**：專題研究  
-- **貢獻**：系統設計規劃與開發  
-- **重點**：設計嬰兒急救練習模擬器，針對 CPR 訓練數據進行系統開發
+- **貢獻**：系統架構規劃與開發介面  
+- **技術重點**：設計嬰兒急救練習模擬器，針對 CPR 訓練數據進行系統開發
+- **相關成果**
 <img width="870" height="492" alt="image" src="https://github.com/user-attachments/assets/bebb9cc2-93fa-41b3-9d50-45f16c5584a3" />
+<img width="866" height="419" alt="image" src="https://github.com/user-attachments/assets/21f153bd-f3af-40a1-ad73-3c44af8aeb92" />
+<img width="866" height="488" alt="image" src="https://github.com/user-attachments/assets/d2a49dda-46ca-4966-bd2c-80952319e22b" />
+
 
 
 #### 2. 手術室器械盤包追蹤系統
@@ -29,37 +33,59 @@
   - 功能討論與流程設計  
   - UI/UX 設計  
   - 權限規劃  
-  - 系統撰寫與測試流程  
-- **成果**：完整的醫療追蹤管理系統  
+  - 系統撰寫與測試流程
+- **技術重點**：需求規劃、整個系統從零開始設計、協作開發
+- **相關成果**：
+<img width="881" height="473" alt="image" src="https://github.com/user-attachments/assets/c4dad37e-d40f-4827-b4fd-b2a71c56fe78" />
+<img width="930" height="308" alt="image" src="https://github.com/user-attachments/assets/d9952880-8811-4bd8-80c1-a6cb5586c04f" />
+<img width="692" height="381" alt="image" src="https://github.com/user-attachments/assets/fabeaaab-bc6b-46e7-847d-d4e7e8ff85e7" />
 
 ---
 
 ### 🎓 研究所時期
 
 #### 3. 基於 FHIR 標準的資料處理系統
-- **任務內容**：  
+- **開發流程**：  
   - 維護與優化既有功能  
-  - 爬取醫療官網資料  
-  - 設計互動式介面並上傳伺服器  
+  - 爬取FHIR官網欄位資料  
+  - 設計互動式介面
+  - 上傳伺服器  
   - GitHub 版本控管  
   - 登入 & 第三方驗證  
   - 專案進度協調與測試  
-- **技術重點**：FHIR 標準應用、後端整合、協作開發  
+- **技術重點**：資料交換與處理、後端整合、協作開發
+- **相關成果**
+<img width="706" height="577" alt="image" src="https://github.com/user-attachments/assets/3369dc10-20df-4988-86c7-564fa8bc8d09" />
+<img width="736" height="541" alt="image" src="https://github.com/user-attachments/assets/1f580776-506c-4233-8f89-10d5b3de2b9e" />
+
+
 
 #### 4. 菲律賓保險申報表單系統
-- **需求背景**：  
-  - 分析菲律賓健保 CF4 申報表單  
-  - 對照醫療格式欄位進行資料處理  
-- **成果**：  
+- **開發流程**：  
+  - 規劃設計菲律賓健保申報表單需求
+  - 對照醫療格式FHIR欄位
   - 設計 CF4 資料顯示介面  
-  - 模擬使用情境並進行測試  
+  - 模擬使用情境並進行測試
+- **技術重點**：規劃需求、資料對照和交換、後端整合、國際合作
+- **相關成果**
+<img width="865" height="740" alt="image" src="https://github.com/user-attachments/assets/f3ad29c8-5711-44f0-82e7-923b98b199c8" />
+<img width="865" height="546" alt="image" src="https://github.com/user-attachments/assets/d0d44c24-7918-494a-a8ed-ee4ee5fb5c43" />
+<img width="865" height="487" alt="image" src="https://github.com/user-attachments/assets/352cfa15-47f5-4c0e-88df-f7abefc30984" />
+
+
 
 ---
 
-## 🏆 證書與經歷
-- 菲律賓醫院實習經驗  
-- 國際 FHIR 線上課程修習  
-- 2023 臺灣醫學資訊互通聯測松  
-- 個人座右銘：**走出舒適圈，嘗試新事物**  
+## 🏆 證書與經歷 
+**-走出舒適圈，嘗試新事物**  
+- 菲律賓實習經驗
+![實習證明](https://github.com/user-attachments/assets/4f41891b-d9b6-4344-a78f-8be4224294a2)
+
+- 國際 FHIR 線上課程
+![國際FHIR線上課程](https://github.com/user-attachments/assets/69c8a048-62c0-4ca1-83ef-bb54f71ef402)
+
+- 2023 臺灣醫學資訊互通聯測松
+![聯測](https://github.com/user-attachments/assets/5e81d598-38f9-42ae-9c7c-4eebaf1d51d0)
+
 
 
