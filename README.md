@@ -70,7 +70,8 @@
 - **相關成果**
 <img width="660" height="378" alt="image" src="https://github.com/user-attachments/assets/efd48a1d-a7ef-4e20-99da-fd27353f140a" />
 <img width="865" height="546" alt="image" src="https://github.com/user-attachments/assets/d0d44c24-7918-494a-a8ed-ee4ee5fb5c43" />
-<img width="865" height="487" alt="image" src="https://github.com/user-attachments/assets/352cfa15-47f5-4c0e-88df-f7abefc30984" />
+<img width="1090" height="613" alt="image" src="https://github.com/user-attachments/assets/185b5eab-a1ee-4634-9fca-0789ca5cd914" />
+
 
 
 
